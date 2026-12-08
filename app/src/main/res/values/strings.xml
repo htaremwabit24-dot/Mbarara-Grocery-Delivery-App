@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Mbarara Grocery</string>
+    <string name="welcome_title">Welcome to Mbarara Grocery Delivery</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="enter_pin">Enter PIN / Password</string>
+    <string name="select_role">Select Role</string>
+    <string name="customer">Customer</string>
+    <string name="vendor">Vendor</string>
+    <string name="middleman">Middleman / Dispatcher</string>
+    <string name="rider">Boda Rider</string>
+
+    <!-- Cart & Order -->
+    <string name="cart">My Cart</string>
+    <string name="checkout">Checkout</string>
+    <string name="order_placed">Order Placed</string>
+    <string name="sub_order">Vendor Sub-Order</string>
+    <string name="packed_at_hub">Packed at Hub</string>
+    <string name="handed_to_rider">Handed to Boda Rider</string>
+    <string name="delivered">Delivered</string>
+
+    <!-- Payment & USSD -->
+    <string name="wallet">Wallet</string>
+    <string name="mtn_momo">MTN Mobile Money</string>
+    <string name="airtel_money">Airtel Money</string>
+    <string name="cash_on_delivery">Cash on Delivery</string>
+    <string name="ussd_fee_notice">USSD service fee of UGX 500 applies</string>
+</resources>

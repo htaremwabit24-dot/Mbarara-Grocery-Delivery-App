@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Mbarara Grocery</string>
+    <string name="welcome_title">Tukwaniriza mu Mbarara Grocery Delivery</string>
+    <string name="login">Yingira (Login)</string>
+    <string name="register">Wewandiise (Register)</string>
+    <string name="phone_number">Namba y\'Essimu</string>
+    <string name="enter_pin">Ingiza PIN / Password</string>
+    <string name="select_role">Londa Omulimu</string>
+    <string name="customer">Omuguzi (Customer)</string>
+    <string name="vendor">Omutunzi (Vendor)</string>
+    <string name="middleman">Omuwolereza/Mugabuzi (Middleman)</string>
+    <string name="rider">Omuvugi wa Boda (Rider)</string>
+
+    <!-- Cart & Order -->
+    <string name="cart">Ekikapu kyange (Cart)</string>
+    <string name="checkout">Sasula (Checkout)</string>
+    <string name="order_placed">Oda ekoleddwa</string>
+    <string name="sub_order">Oda y\'Omutunzi</string>
+    <string name="packed_at_hub">Esibiwwa ku Hub</string>
+    <string name="handed_to_rider">Eheereddwa Omuvugi wa Boda</string>
+    <string name="delivered">Etuusiddwa</string>
+
+    <!-- Payment & USSD -->
+    <string name="wallet">Ensawo (Wallet)</string>
+    <string name="mtn_momo">MTN Mobile Money</string>
+    <string name="airtel_money">Airtel Money</string>
+    <string name="cash_on_delivery">Sasula ng\'Etuuse (Cash)</string>
+    <string name="ussd_fee_notice">Fiisi ya USSD za Shillingi 500</string>
+</resources>
